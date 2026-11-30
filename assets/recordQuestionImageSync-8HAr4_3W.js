@@ -1,0 +1,1 @@
+import"./storage-DtH_5iKp.js";import{r as e}from"./questionImageRecords-CX2-kNQp.js";import"./questionImageCloud-DahTiCMY.js";function t(t){if(t===null)throw Error(`画像の削除情報は画像本体を持ちません。`);let n=JSON.parse(t);if(!e(n))throw Error(`画像の差分情報が不正です。`);return n}export{t};
