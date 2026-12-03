@@ -1,0 +1,1 @@
+import{t as e}from"./MedicalApp-HSLIupt9.js";export{e as openPdf};
