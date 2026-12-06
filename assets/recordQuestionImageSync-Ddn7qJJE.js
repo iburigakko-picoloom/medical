@@ -1,0 +1,1 @@
+import"./storage-BzP_erdU.js";import{r as e}from"./questionImageRecords-DpPS_WS4.js";import"./questionImageCloud-DhLVI6_P.js";function t(t){if(t===null)throw Error(`画像の削除情報は画像本体を持ちません。`);let n=JSON.parse(t);if(!e(n))throw Error(`画像の差分情報が不正です。`);return n}export{t};
