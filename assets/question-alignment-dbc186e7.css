@@ -1,0 +1,25 @@
+/* Quiz Medical: keep question copy and the instruction label centered; leave choices, answer controls and the PDF launcher in place. */
+.quiz-runner .quiz-runner__question-panel .quiz-runner__question-text { text-align: center; }
+.quiz-runner .qm-run-flow .quiz-question-heading {
+  display: grid;
+  grid-template-columns: minmax(0,1fr);
+  gap: 0;
+}
+.quiz-runner .qm-run-flow .quiz-question-heading .quiz-question-kicker {
+  grid-area: 1 / 1;
+  display: grid;
+  grid-template-columns: minmax(0,1fr) max-content minmax(0,1fr);
+  column-gap: 6px;
+  row-gap: 4px;
+  align-items: center;
+  text-align: left;
+}
+.quiz-runner .qm-run-flow .quiz-question-heading .question-instruction-badge {
+  grid-column: 2;
+  justify-self: center;
+}
+.quiz-runner .qm-run-flow .quiz-question-heading .quiz-question-material {
+  grid-area: 1 / 1;
+  align-self: start;
+  justify-self: end;
+}
