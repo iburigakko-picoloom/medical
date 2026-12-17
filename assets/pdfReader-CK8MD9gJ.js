@@ -1,0 +1,1 @@
+import{t as e}from"./MedicalApp-B9z_5EkS.js";export{e as openPdf};
