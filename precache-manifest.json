@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "buildId": "mxr79cvx-vv2x5b1h-center-dbc186e7",
+  "buildId": "mxr79cvx-vv2x5b1h-answer-display-20261217a",
   "files": [
     "assets/MedicalApp-DOJhth2r.css",
     "assets/MedicalApp-m1e2s9YI.js",
@@ -230,7 +230,7 @@
     "assets/pdfjs/wasm/qcms_bg.wasm",
     "assets/photoMaterial-Cy-WDQod.js",
     "assets/publicationMaterialService-DchJvajJ.js",
-    "assets/question-alignment-dbc186e7.css",
+    "assets/question-display-20261217a.css",
     "assets/questionImageCloud-I3pwPF44.js",
     "assets/questionImageRecords-BjBFqgiO.js",
     "assets/quiz-CpHSQ9Hw.js",
