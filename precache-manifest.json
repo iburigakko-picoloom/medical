@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "buildId": "mxr79cvx-vv2x5b1h-answer-display-20261217b",
+  "buildId": "mxr79cvx-vv2x5b1h-update-fix-20261217c",
   "files": [
     "assets/MedicalApp-DOJhth2r.css",
-    "assets/MedicalApp-m1e2s9YI.js",
+    "assets/MedicalApp-m1e2s9YI.js","assets/MedicalApp-b5caa7e0.js",
     "assets/accountStorage-DAOUS7Vj.js",
     "assets/accountUnionJournal-DAxXI3DH.js",
     "assets/accountUnionWork-dS8jMn_w.js",

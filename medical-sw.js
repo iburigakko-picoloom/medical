@@ -1,6 +1,6 @@
 // Built medical shell only. A complete build is installed atomically.
 const base = new URL("./", self.location.href);
-const build = "mxr79cvx-vv2x5b1h-answer-display-20261217b";
+const build = "mxr79cvx-vv2x5b1h-update-fix-20261217c";
 const cacheName = "medical-shell-" + build;
 function releaseUrl(path) {
   const url = new URL(path, base);
