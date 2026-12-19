@@ -1,9 +1,10 @@
 {
   "version": 1,
-  "buildId": "mxr79cvx-vv2x5b1h-question-left-20261217d",
+  "buildId": "quiz-medical-combination-explanations-20261219-9b8eb130",
   "files": [
     "assets/MedicalApp-DOJhth2r.css",
-    "assets/MedicalApp-m1e2s9YI.js","assets/MedicalApp-b5caa7e0.js",
+    "assets/MedicalApp-m1e2s9YI.js",
+    "assets/MedicalApp-b5caa7e0.js",
     "assets/accountStorage-DAOUS7Vj.js",
     "assets/accountUnionJournal-DAxXI3DH.js",
     "assets/accountUnionWork-dS8jMn_w.js",
@@ -250,6 +251,7 @@
     "assets/web-BDHGbk52.js",
     "assets/web-CTN4TO-D.js",
     "assets/web-CmfLYa0s.js",
-    "assets/wholeRecovery-P3TbDUDB.js"
+    "assets/wholeRecovery-P3TbDUDB.js",
+    "assets/MedicalApp-9b8eb130.js"
   ]
 }
