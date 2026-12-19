@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "buildId": "quiz-medical-combination-explanations-20261219-9b8eb130",
+  "buildId": "quiz-medical-combination-answer-20261219-e89275ae",
   "files": [
     "assets/MedicalApp-DOJhth2r.css",
     "assets/MedicalApp-m1e2s9YI.js",
@@ -252,6 +252,7 @@
     "assets/web-CTN4TO-D.js",
     "assets/web-CmfLYa0s.js",
     "assets/wholeRecovery-P3TbDUDB.js",
-    "assets/MedicalApp-9b8eb130.js"
+    "assets/MedicalApp-9b8eb130.js",
+    "assets/MedicalApp-e89275ae.js"
   ]
 }
