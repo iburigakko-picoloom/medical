@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "buildId": "quiz-medical-pdf-links-20261226-45aca8bbf67e",
+  "buildId": "quiz-medical-study-20261227-8d4be50d6728",
   "files": [
     "assets/MedicalApp-DOJhth2r.css",
     "assets/MedicalApp-m1e2s9YI.js",
@@ -254,6 +254,8 @@
     "assets/wholeRecovery-P3TbDUDB.js",
     "assets/MedicalApp-9b8eb130.js",
     "assets/MedicalApp-8d797d096160.js",
-    "assets/MedicalApp-45aca8bbf67e.js"
+    "assets/MedicalApp-45aca8bbf67e.js",
+    "assets/MedicalApp-8d4be50d6728.js",
+    "assets/study-8d4be50d6728.css"
   ]
 }
