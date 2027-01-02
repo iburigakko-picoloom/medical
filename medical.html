@@ -1,8 +1,6 @@
 <!doctype html><html lang="ja"><head>
     <meta name="quiz-build-id" content="quiz-medical-study-20270102-67c86470be8a" />
-    <meta name="quiz-source-revision" content="039f9dbe82f8357ad6b4008456f8e4e359a620ce" /><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="manifest" href="./medical.webmanifest"><meta name="theme-color" content="#173c35"><link rel="apple-touch-icon" href="./icons/icon-192.png"><title>Quiz Make Medical</title>  <script type="importmap">{"imports":{"/medical/assets/accountStorage-DAOUS7Vj.js":"/medical/assets/accountStorage-890b2511407d.js","/medical/assets/MedicalApp-m1e2s9YI.js":"/medical/assets/MedicalApp-67c86470be8a.js","/medical/assets/materialStorage-TB34WE8c.js":"/medical/assets/materialStorage-890b2511407d.js"}}</script><script type="module" crossorigin src="/medical/assets/medical-CQ_nZHnL.js"></script>
-<link rel="stylesheet" href="/medical/assets/question-display-20261217d.css">
-<link rel="stylesheet" href="/medical/assets/study-67c86470be8a.css"><style id="qm-launch-style">
+    <meta name="quiz-source-revision" content="039f9dbe82f8357ad6b4008456f8e4e359a620ce" /><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="manifest" href="./medical.webmanifest"><meta name="theme-color" content="#173c35"><link rel="apple-touch-icon" href="./icons/icon-192.png"><title>Quiz Make Medical</title>  <link rel="stylesheet" href="/medical/assets/question-display-20261217d.css"><style id="qm-launch-style">
   #qm-launch{display:none}
   #root:empty + #qm-launch{
     position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;
@@ -26,4 +24,35 @@
   <i aria-hidden="true"></i>
   <p>ログイン状態を確認しています</p>
   <a href="">画面を再読み込み</a>
-</section></body></html>
+</section><script>function launch(entry,aliases,jsKey,moduleURL){
+  document.querySelector('meta[name=quiz-build-id]').content=entry.buildId;
+  const link=document.createElement('link');
+  link.rel='stylesheet';
+  link.href=entry.css;
+  document.head.append(link);
+  const imports=document.createElement('script');
+  imports.type='importmap';
+  imports.textContent=JSON.stringify({imports:{...aliases,[jsKey]:entry.js}});
+  document.head.append(imports);
+  const script=document.createElement('script');
+  script.type='module';
+  script.crossOrigin='anonymous';
+  script.src=moduleURL;
+  document.head.append(script);
+}
+async function boot(fallback,aliases,key,moduleURL){
+  let entry=fallback;
+  const controller=new AbortController();
+  const timer=setTimeout(()=>controller.abort(),4000);
+  try{
+    const res=await fetch('/medical-ui/entry.json',{cache:'no-store',signal:controller.signal});
+    if(!res.ok)throw Error('No UI release');
+    const candidate=await res.json();
+    const id=/^quiz-medical-ui-([a-f0-9]{16})$/.exec(candidate.buildId)?.[1];
+    if(id && candidate.js==='/medical-ui/assets/MedicalApp-'+id+'.js' &&
+       candidate.css==='/medical-ui/assets/study-'+id+'.css')entry=candidate;
+  }catch{/* The embedded production release is still available. */}
+  finally{clearTimeout(timer)}
+  launch(entry,aliases,key,moduleURL);
+}
+boot({"buildId":"quiz-medical-study-20270102-67c86470be8a","js":"/medical/assets/MedicalApp-67c86470be8a.js","css":"/medical/assets/study-67c86470be8a.css"},{"/medical/assets/accountStorage-DAOUS7Vj.js":"/medical/assets/accountStorage-890b2511407d.js","/medical/assets/MedicalApp-m1e2s9YI.js":"/medical/assets/MedicalApp-67c86470be8a.js","/medical/assets/materialStorage-TB34WE8c.js":"/medical/assets/materialStorage-890b2511407d.js","/medical-ui/assets/":"/medical/assets/","/medical-ui/assets/accountStorage-DAOUS7Vj.js":"/medical/assets/accountStorage-890b2511407d.js","/medical-ui/assets/materialStorage-TB34WE8c.js":"/medical/assets/materialStorage-890b2511407d.js"},"/medical/assets/MedicalApp-m1e2s9YI.js","/medical/assets/medical-CQ_nZHnL.js");</script></body></html>
